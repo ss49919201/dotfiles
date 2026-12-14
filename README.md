@@ -12,6 +12,7 @@ $ ln -s ~/ghq/github.com/ss49919201/dotfiles/_wezterm.lua ~/.wezterm.lua
 $ ln -s ~/ghq/github.com/ss49919201/dotfiles/nvim ~/.config/nvim
 $ ln -s ~/ghq/github.com/ss49919201/dotfiles/ghostty/config ~/.config/ghostty/config
 $ ln -s ~/ghq/github.com/ss49919201/dotfiles/_ideavimrc ~/.ideavimrc
+$ ln -s ~/ghq/github.com/ss49919201/dotfiles/mise/config.toml ~/.config/mise/config.toml
 ```
 
 ## Desktop application

@@ -1,0 +1,13 @@
+[tools]
+bun = "latest"
+deno = "latest"
+go = "1.27"
+java = "openjdk-25"
+node = "22"
+pnpm = "latest"
+python = "latest"
+rust = "latest"
+sbt = "latest"
+terraform = "latest"
+uv = "latest"
+yarn = "latest"
